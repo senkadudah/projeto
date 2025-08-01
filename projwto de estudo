@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard</title>
+</head>
+<body>
+    
+</body>
+</html><body>
+    <main>
+    </main>
+    <footer>
+        <p>Projeto desenvolvido pela Alura, sem fins lucrativos</p>
+    </footer>
+</body><main>
+        <section id="container">
+                <article class="cartao">
+                </article>
+        </section>
+</main><main>
+        <section id="container">
+                <article class="cartao">
+                        <div class="cartao__conteudo">
+                                <h3>Programação</h3>
+                                <div class="cartao__conteudo__pergunta">
+                                        O que é JavaScript?
+                                </div>
+                                <div class="cartao__conteudo__resposta">
+                                        O JavaScript é uma linguagem de programação
+                                </div>
+                        </div>
+                </article>
+        </section>
+</main><article class="cartao">
+        <div class="cartao__conteudo">
+                <h3>Programação</h3>
+                <div class="cartao__conteudo__pergunta">
+                        O que é CSS?
+                </div>
+                <div class="cartao__conteudo__resposta">
+                        O CSS é uma linguagem de estilização
+                </div>
+        </div>
+</article><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard</title><main>
+
+    </main>
+    <footer>
+        <p>Projeto desenvolvido pela Alura, sem fins lucrativos.</p>
+    </footer><main>
+    <section id="container"> 
+
+</section><article class="cartao">
+                <div class="cartao__conteudo">
+
+                </div>
+            </article><h3> Programação </h3><div class="cartao__conteudo__pergunta">
+O que é Java Script?
+</div><div class="cartao__conteudo__resposta">
+O Java Script é uma linguagem de programação.
+</div>
+<article class="cartao">
+        <div class="cartao__conteudo">
+                <h3> Programação </h3>
+                      <div class="cartao__conteudo__pergunta">
+                            O que é CSS?
+                        </div>                        
+                       <div class="cartao__conteudo__resposta">
+                            O CSS é uma linguagem de estilização.
+                         </div>
+                        </div>
+                            
+         </article><head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet"
+  />
+  <title>Flashcard</title>
+</head><link rel="stylesheet" href="assets/style.css">body {
+    background-color: bisque;
+}footer {
+    background-color: black;
+    color: white;
+}footer {
+    background-color: black;
+    color: white;
+    position: fixed;
+    bottom: 0;
+}footer {
+    background-color: black;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}footer {
+    background-color: black;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 2rem;
+}footer p {
+    text-align: center;
+}footer p {
+    text-align: center;
+    font-size: 0.6rem;
+}footer p {
+    text-align: center;
+    font-size: 0.6rem;
+    margin-top: 0.5rem;
+}body {
+    background-color: bisque;
+    font-family: Bai Jamjuree;
+}<link rel="stylesheet" href="assets/style.css">body {
+    background-color: bisque;
+}footer {
+    background-color: black;
+    color: white;
+}footer {
+    background-color: black;
+    color: white;
+    bottom:0;
+    position:fixed;
+    width:100%;
+}footer p{
+    text-align: center;
+    font-size: 0.6rem;
+}    height:2rem;    margin-top: 0,5rem; font-family: Bai Jamjuree;
+<!-- código omitido -->
+
+<main>
+    <section id="container">
+
+<!-- código omitido -->127.0.0.1:5500Programação   
+O que é JavaScript? 
+O JavaScript é uma linguagem de programação
+
+Programação   
+O que é CSS? 
+O CSS é uma linguagem de estilização/* código omitido */
+
+#container {
+
+}
+
+/* código omitido *//* código omitido */
+
+#container {
+    display: flex;
+}
+
+/* código omitido */<!-- código omitido -->
+
+<main>
+    <section id="container">
+        <article class="cartao">
+
+<!-- código omitido -->/* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+}
+
+/* código omitido */<!-- código omitido -->
+
+<h3>Programação</h3>
+<div class="cartao_conteudo_pergunta">
+    O que é JavaScript?
+</div>
+<div class="cartao_conteudo_resposta">
+    O JavaScript é uma linguagem de programação
+</div>
+
+<!-- código omitido --><!-- código omitido -->
+
+<h3>Programação</h3>
+<div class="cartao_conteudo_pergunta">
+    <p>O que é JavaScript?</p>
+</div>
+<div class="cartao_conteudo_resposta">
+    <p>O JavaScript é uma linguagem de programação</p>
+</div>
+
+<!-- código omitido -->
+
+<h3>Programação</h3>
+<div class="cartao_conteudo_pergunta"> 
+    <p>O que é CSS?</p>
+</div>
+<div class="cartao_conteudo_resposta"> 
+    <p>O CSS é uma linguagem de estilização</p>
+</div>
+
+<!-- código omitido -->/* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+}
+
+/* código omitido *//* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+    height: 20rem;
+}
+
+/* código omitido *//* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+    height: 20rem;
+    flex-grow: 1;
+}
+
+/* código omitido *//* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+    height: 20rem;
+    flex-grow: 1;
+    flex-basis: calc(33% - 6rem);
+}
+
+/* código omitido */<!-- código omitido -->
+
+<article class="cartao">
+        <div class="cartao__conteudo">
+            <h3>Programação</h3>
+            <div class="cartao_conteudo_pergunta"> 
+                <p>O que é CSS?</p>
+            </div>
+            <div class="cartao_conteudo_resposta">
+            <p>0 CSS é uma linguagem de estilização</p>
+        </div>
+    </div>
+</article>
+
+<!-- código omitido -->/* código omitido */
+
+#container {
+    display: flex;
+}
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+    height: 20rem;
+    flex-grow: 1;
+    flex-basis: calc(33% - 6rem);
+}
+
+.cartao__conteudo {
+    text-align: center;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo {
+    text-align: center;
+    background-color: aquamarine;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo {
+    text-align: center;
+    background-color: aquamarine;
+    height: 100%;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao {
+    /*margin: 1rem 1rem;*/
+    background-color: aqua;
+    height: 20rem;
+    flex-grow: 1;
+    flex-basis: calc(33% - 6rem);
+}
+
+.cartao__conteudo {
+    text-align: center;
+    background-color: aquamarine;
+    height: 100%;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao {
+    margin: 1rem 1rem;
+    background-color: aqua;
+    height: 20rem;
+    flex-grow: 1;
+    flex-basis: calc(33% - 6rem);
+}
+
+.cartao__conteudo {
+    text-align: center;
+    /*background-color: aquamarine;*/
+    height: 100%;
+}
+
+/* código omitido */<!-- código omitido -->
+
+<article class="cartao">
+        <div class="cartao__conteudo">
+            <h3>Programação</h3>
+            <div class="cartao_conteudo_pergunta"> 
+                <p>O que é JavaScript?</p>
+
+<!-- código omitido -->/* código omitido */
+
+.cartao__conteudo h3 {
+    background-color: tomato;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo h3 {
+    background-color: tomato;
+    text-align: left;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo h3 {
+    background-color: tomato;
+    text-align: left;
+    padding: 0.5rem;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo h3 {
+    background-color: tomato;
+    text-align: left;
+    padding: 0.5rem;
+    position: absolute;
+}
+
+/* código omitido *//* código omitido */
+
+.cartao__conteudo h3 {
+    background-color: tomato;
+    text-align: left;
+    padding: 0.5rem;
+    position: absolute;
+    margin: 0.6rem;
+    border-radius:0.6rem;
+    font-size: 1vw;
+    
+}
+
+/* código omitido */
